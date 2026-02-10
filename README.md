@@ -1,7 +1,7 @@
-# 📈 Stock Report Video (SRV)
+# 📈 Financial Report to Video
 
 <p align="center">
-  <strong>Generate NotebookLM video explanations from financial reports (10-K, 10-Q, earnings reports)</strong>
+  <strong>Automatically convert financial reports (10-K, 10-Q, earnings reports) into engaging video explanations using NotebookLM</strong>
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 ```bash
 # Clone or navigate to the project
-cd stock-report-video
+cd financial-report-to-video
 
 # Create and activate virtual environment (recommended)
 python -m venv .venv
@@ -119,7 +119,7 @@ srv run --ticker AAPL --headful
 ## 📁 Directory Structure
 
 ```
-stock-report-video/
+financial-report-to-video/
 ├── srv/                    # Main package
 │   ├── cli.py              # CLI commands
 │   ├── config.py           # Configuration
